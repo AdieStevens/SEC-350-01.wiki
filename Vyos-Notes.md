@@ -34,3 +34,11 @@
   * `set system name-server 10.0.17.2`
   * `commit`
   * `save `
+* Configuring fw01 for NAT and DNS Forwarding on fw01 
+  * `configure`
+  * `set nat source rule 10 description "NAT FROM DMA to WAN ( whatever you want )"`
+  * `set nat source rule 10 outbound - interface eth0 `
+  * `set nat source rule 10 source address 172.16.50.0/29 (DMZ network) `
+  * `set nat source rule 10 translation address masquerade`
+  * `commit`
+  * `save`
