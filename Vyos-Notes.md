@@ -5,9 +5,9 @@
  - Enter `commit` to apply changes
  - Enter `save` to make sure changes save after reloads
 * Setting Hostname 
-`configure
- set system host-name your-hostname
- commit
- save 
- exit`
+`configure`
+`set system host-name your-hostname`
+`commit`
+`save `
+`exit`
  
