@@ -1,4 +1,13 @@
 # Network Configuration on VYOS 
 
-* Setting your hostname `fdsafd`
+* Basic
+ - Enter `configure` to go into editing mode 
+ - Enter `commit` to apply changes
+ - Enter `save` to make sure changes save after reloads
+* Setting Hostname 
+`configure
+ set system host-name your-hostname
+ commit
+ save 
+ exit`
  
