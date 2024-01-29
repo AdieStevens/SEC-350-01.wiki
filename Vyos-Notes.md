@@ -23,7 +23,7 @@
     - `save`
     - `exit`
 * Setting IP address and subnetmask to interfaces 
-* * `edit`
-* * `set interfaces ethernet ethx address x.x.x.x/x`
-* * `save`
-* * `commit`
+  * `edit`
+  * `set interfaces ethernet ethx address x.x.x.x/x`
+  * `save`
+  * `commit`
