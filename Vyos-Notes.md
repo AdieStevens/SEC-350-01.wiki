@@ -16,3 +16,9 @@
     - `delete interfaces ethernet eth0 address dhcp `
     - `commit`
     - `save `
+* Set interface description 
+    - `configure`
+    - `set interfaces ethernet eth0 description SEC350-WAn`
+    - `commit`
+    - `save`
+    - `exit`
