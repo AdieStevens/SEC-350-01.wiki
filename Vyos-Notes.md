@@ -10,4 +10,6 @@
     - `commit`
     - `save `
     - `exit`
- 
+* Interfaces 
+    * First we needed to check if any interfaces are configured with a dhcp, if so then we needed to run the delete command
+    
