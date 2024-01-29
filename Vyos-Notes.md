@@ -27,3 +27,5 @@
   * `set interfaces ethernet ethx address x.x.x.x/x`
   * `save`
   * `commit`
+* Gateway and DNS 
+> dasf
