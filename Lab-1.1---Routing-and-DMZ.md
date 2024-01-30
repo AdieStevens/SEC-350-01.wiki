@@ -15,3 +15,7 @@
    * `sudo systemctl enable rsyslog`
    * `sudo systemctl start rsyslog`
    * `sudo systemctl status rsyslog`
+* Create file on web01 to communicate with log01 (172.16.50.5)
+   * `nano /etc/rsyslog.d/sec350.conf`
+* In the file write  
+    * `user.noteice @172.16.50.5`(log01 address) 
