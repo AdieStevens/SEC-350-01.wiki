@@ -10,3 +10,8 @@
    * Check if this worked by typing 
         * `netstat -tupan | grep 514`
 
+* Make sure rsyslog is installed and running on where you want to communicate through in this case our web01 box
+   * `yum install rsyslog`
+   * `sudo systemctl enable rsyslog`
+   * `sudo systemctl start rsyslog`
+   * `sudo systemctl status rsyslog`
