@@ -1,3 +1,2 @@
-# Lab Overview 
+# syslog notes
 
-# Troubleshooting/Errors
