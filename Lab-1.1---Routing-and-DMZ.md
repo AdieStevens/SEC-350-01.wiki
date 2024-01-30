@@ -19,3 +19,11 @@
    * `nano /etc/rsyslog.d/sec350.conf`
 * In the file write  
     * `user.noteice @172.16.50.5`(log01 address) 
+* Test rsyslog messaging from web01 to log01, on web 01 use local logger utility to send a syslog message 
+   * `sudo systemctl restart rsyslog`
+   * `logger -t test TESTFROMWEB01TOLOG01`
+* Now on log01
+   * `sudo tail /var/log/messages`
+   *  You should see your message in there if not try restarting rsyslog on both machines and check your network configurations on both boxes
+   
+    
