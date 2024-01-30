@@ -1,7 +1,12 @@
 # syslog notes
 
-* To allow syslog traffic we need to allowe UDP and TCP 514 ports for syslog traffic permanently 
- * `sudo firewall-cmd --permanent --add-port=514/tcp`
- * `sudo firewall-cmd --permanent --add-port=514/udp`
- * `sudo firewall-cmd --reload`
+* To allow log01 syslog traffic we need to allowe UDP and TCP 514 ports for syslog traffic permanently 
+    * `sudo firewall-cmd --permanent --add-port=514/tcp`
+    * `sudo firewall-cmd --permanent --add-port=514/udp`
+    * `sudo firewall-cmd --reload`
+* Now we need to be able to recieve these syslog messages through these ports on log01 and we can find that in 
+   * `nano /etc/rsyslog.conf`
+   * go down to where it talks about udp and tcp 514 and uncomment those lines out
+   * Check if this worked by typing 
+        * `netstat -tupan | grep 514`
 
