@@ -7,3 +7,4 @@ Welcome to the SEC-350-01 wiki!
 # Labs
 
 * [[ Lab 1.1 - Routing and DMZ ]] 
+* [[ lab 2.1 - Standardizing Timezone ]] 
