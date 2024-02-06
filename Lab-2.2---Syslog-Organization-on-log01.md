@@ -31,9 +31,9 @@
        * only changes we made to the web01 was when I went over the log authpriv messages 
 
 * How to forward authentication events from vyos to a remote syslog server 
-      * `Set system syslog host 172.16.50.5 facility authpriv level info`
-      * `commit`
-      * `save`   
+    * `Set system syslog host 172.16.50.5 facility authpriv level info`
+    * `commit`
+    * `save`   
 
 # Troubleshooting 
 
