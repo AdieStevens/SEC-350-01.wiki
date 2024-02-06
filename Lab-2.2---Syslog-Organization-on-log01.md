@@ -12,5 +12,6 @@
        * `ssh-copy-id user@x.x.x.x `
   * now you can ssh 
        * `ssh user@x.x.x.x`
-
+* How to log authpriv messages on linux systems 
+    * go into your file where 
      
