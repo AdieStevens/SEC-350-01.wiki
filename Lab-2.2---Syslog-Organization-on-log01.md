@@ -17,8 +17,7 @@
     * `sudo nano /etc/rsyslog.d/sec350.conf`
     * then add 
        * `authpriv.* @x.x.x.x` (log01 ip address in the x's) 
-* rsyslog documentation covering the new drop in file configuration on the server as well as the changes to the 
-* web 01 client to forward authentication events. 
+* rsyslog documentation covering the new drop in file configuration on the server as well as the changes to the web 01 client to forward authentication events. 
    * we wget a custome rsyslog drop in file to do this we did 
    * Yum install wget if you have not already 
        * Cd /etc/rsylog.d
