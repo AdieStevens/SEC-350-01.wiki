@@ -37,4 +37,10 @@
 
 # Troubleshooting 
 
-* 
+* Make sure to set nat source rule to your wan interface for me that was eth0 
+* make sure to set up DNS forwarding for LAN 
+* Check to make sure your VMware is on the right network adapter
+* Reboot vyos everytime you try something new 
+* Make sure you have packages 
+    * yum install tree,wget or whatever package you are trying to use
+* check syntax but really that was it not too much trouble this lab 
