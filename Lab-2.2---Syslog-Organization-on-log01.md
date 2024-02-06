@@ -17,12 +17,13 @@
     * `sudo nano /etc/rsyslog.d/sec350.conf`
     * then add 
        * `authpriv.* @x.x.x.x` (log01 ip address in the x's) 
-* rsyslog documentation covering the new drop in file configuration on the server as well as the changes to the web 01 client to forward authentication events. 
-      * we wget a custome rsyslog drop in file to do this we did 
-      * Yum install wget if you have not already 
-           * Cd /etc/rsylog.d
-           * Wget http://path/to/file.conf
-           * Wget https://raw/.githubusercontent.com/gmcyber/sec-350-share/main/03-sec250.conf
+* rsyslog documentation covering the new drop in file configuration on the server as well as the changes to the 
+* web 01 client to forward authentication events. 
+   * we wget a custome rsyslog drop in file to do this we did 
+   * Yum install wget if you have not already 
+       * Cd /etc/rsylog.d
+       * Wget http://path/to/file.conf
+       * Wget https://raw/.githubusercontent.com/gmcyber/sec-350-share/main/03-sec250.conf
            * Send web 01 message that we have done through previous labs to test it 
            * Logger -t SEC350 blah blah blah 
            * Cat /var/log/remote-syslog/web01-adie/2024.02.06.SEC350.log ( make sure you check your date 
