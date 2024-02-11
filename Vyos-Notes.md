@@ -30,7 +30,7 @@
 * Gateway and DNS 
   * Now these interfaces on our firewall on vyos need to be informed on how to get out to the internet. We will be setting both the deafult gateway and DNS server at 10.0.17.2 
   * `edit `
-  * `set protocols static router 0.0.0.0/0 next-hop 10.0.17.2`
+  * `set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
   * `set system name-server 10.0.17.2`
   * `commit`
   * `save `
