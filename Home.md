@@ -9,3 +9,4 @@ Welcome to the SEC-350-01 wiki!
 * [[ Lab 1.1 - Routing and DMZ ]] 
 * [[ lab 2.1 - Standardizing Timezone ]] 
 * [[ Lab 2.2 - Syslog Organization on log01 ]] 
+* [[ Lab 3.2 - Wazuh ]]
