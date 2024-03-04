@@ -26,3 +26,12 @@
 
  * `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"` 
  * I suggest doing this through ssh on a kali box so you can copy and paste
+
+# Troubles
+
+* Wazuh dashboard was not loading to fix it 
+   * `sudo chmod 777 /etc/init.d/wazuh-indexer`
+   * `sudo ls -la /etc/init.d/wazuh-indexer`
+   * `systemctl daemon-reload`
+   * `systemctl enable wazuh-indexer`
+   * `systemctl start wazuh-indexer`
