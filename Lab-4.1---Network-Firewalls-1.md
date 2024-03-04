@@ -37,3 +37,5 @@
    * `systemctl start wazuh-indexer`
 * Forgeting password 
    * `bash wazuh-passwords-tool.sh -u admin -p Secr3tP4ssw*rd`
+* CHECK FIREWALL CONFIGURATIONS
+* Make sure your rip protocols are correct
