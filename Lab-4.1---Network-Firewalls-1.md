@@ -35,3 +35,5 @@
    * `systemctl daemon-reload`
    * `systemctl enable wazuh-indexer`
    * `systemctl start wazuh-indexer`
+* Forgeting password 
+   * `bash wazuh-passwords-tool.sh -u admin -p Secr3tP4ssw*rd`
