@@ -49,3 +49,11 @@ Firewalls and SSH
 * `set firewall name LAN-to-DMZ rule 30 description "Allow SSH from LAN to DMZ"`
 * `commit`
 * `save`
+
+Port Forward TCP/22 -> Jump 
+
+* `set firewall name WAN-to-DMZ rule 20 action 'accept'`
+* `set firewall name WAN-to-DMZ rule 20 description 'Allow SSH from WAN to DMZ' `
+* `set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'`
+* `set firewall name WAN-to-DMZ rule 20 destination port 22`
+* `set firewall name WAN-to-DMZ rule 20 protocol 'tcp'`
