@@ -22,3 +22,4 @@
               addresses: [172.16.50.2]
         version: 2
         
+Make sure to do sudo netplan apply after
