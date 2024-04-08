@@ -89,6 +89,6 @@ On Traveler - Passwordless SSH
 
 # Agent Installation on Jump
 
-Follow 
+**Follow **
 
-* [[ Wazuh 
+* [[ Lab 3.1 Wazuh ]]
