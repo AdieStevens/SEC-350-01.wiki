@@ -11,13 +11,14 @@
 
       network:
         renderer: networkd
-        version: 2
         ethernets:
           ens160:
-            addresses:
-              - 172.16.50.4/29
+            dhcp4: no
+            addresses: [ 172.16.50.4/29
             routes:
               - to: default
                 via: 172.16.50.2
             nameservers:
-              addresses: [172.16.50.4, 8.8.8.8]
+              addresses: [172.16.50.2]
+        version: 2
+        
