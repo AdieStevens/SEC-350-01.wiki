@@ -38,7 +38,7 @@ Then `reboot`
 * `commit`
 * `save`
 
-Firewalls and SSH
+**Firewalls and SSH**
 
 * `set service ssh listen-address 172.16.150.2`
 * `del service ssh listen-address 0.0.0.0`
@@ -50,10 +50,14 @@ Firewalls and SSH
 * `commit`
 * `save`
 
-Port Forward TCP/22 -> Jump 
+**Port Forward TCP/22 -> Jump **
 
 * `set firewall name WAN-to-DMZ rule 20 action 'accept'`
 * `set firewall name WAN-to-DMZ rule 20 description 'Allow SSH from WAN to DMZ' `
 * `set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'`
 * `set firewall name WAN-to-DMZ rule 20 destination port 22`
 * `set firewall name WAN-to-DMZ rule 20 protocol 'tcp'`
+
+# Key Based ssh to the jump box 
+
+**NOTE:** This is for a passwordless ssh from my traveler (windows) to my jump (ubuntu)  
