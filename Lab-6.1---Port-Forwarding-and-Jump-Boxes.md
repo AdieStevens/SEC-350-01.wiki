@@ -7,16 +7,17 @@
 
 **Netplan**
 
-`sudo nano /etc/netplan/00-installer-confing.yaml`
-`network:
-   renderer: networkd
-   ethernets:
-     ens160:
-       dhcp4: no
-       addresses: [172.16.50.4/29
-       routes:
-         - to: default
-           via: 172.16.50.2
-       nameservers:
-         addresses: [172.16.50.2]
-   version: 2`
+     /etc/netplan/00-installer-config.yaml
+
+      network:
+        renderer: networkd
+        version: 2
+        ethernets:
+          ens160:
+            addresses:
+              - 172.16.50.4/29
+            routes:
+              - to: default
+                via: 172.16.50.2
+            nameservers:
+              addresses: [172.16.50.4, 8.8.8.8]
