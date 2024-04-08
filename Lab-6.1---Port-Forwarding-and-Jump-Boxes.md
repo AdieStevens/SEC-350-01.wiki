@@ -40,12 +40,12 @@ Then `reboot`
 
 Firewalls and SSH
 
-`* set service ssh listen-address 172.16.150.2`
-`* del service ssh listen-address 0.0.0.0`
-`* set firewall name LAN-to-DMZ rule 30 action accept`
-`* set firewall name LAN-to-DMZ rule 30 protocol tcp`
-`* set firewall name LAN-to-DMZ rule 30 destination port 22`
-`* set firewall name LAN-to-DMZ rule 30 source address 172.16.150.0/24`
-`* set firewall name LAN-to-DMZ rule 30 description "Allow SSH from LAN to DMZ"`
-`* commit`
-`* save`
+* `set service ssh listen-address 172.16.150.2`
+* `del service ssh listen-address 0.0.0.0`
+* `set firewall name LAN-to-DMZ rule 30 action accept`
+* `set firewall name LAN-to-DMZ rule 30 protocol tcp`
+* `set firewall name LAN-to-DMZ rule 30 destination port 22`
+* `set firewall name LAN-to-DMZ rule 30 source address 172.16.150.0/24`
+* `set firewall name LAN-to-DMZ rule 30 description "Allow SSH from LAN to DMZ"`
+* `commit`
+* `save`
