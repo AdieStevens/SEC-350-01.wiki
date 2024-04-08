@@ -91,4 +91,4 @@ On Traveler - Passwordless SSH
 
 **Follow **
 
-* [[ Lab 3.2 Wazuh ]]
+* [[ Lab 3.2 - Wazuh ]]
