@@ -86,3 +86,9 @@ On Jump - Copy Public Key over to Jump User
 
 On Traveler - Passwordless SSH 
 * `ssh -i adie5-jump adie5-jump@10.0.17.137`
+
+# Agent Installation on Jump
+
+Follow 
+
+* [[ Wazuh 
