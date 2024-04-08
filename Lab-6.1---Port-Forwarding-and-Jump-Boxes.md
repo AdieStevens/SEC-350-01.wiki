@@ -61,3 +61,28 @@ Then `reboot`
 # Key Based ssh to the jump box 
 
 **NOTE:** This is for a passwordless ssh from my traveler (windows) to my jump (ubuntu)  
+
+**Creating Jump User and Authorized Keys**
+
+On Jump - Creating Jump User
+* `sudo useradd -mk /etc/skel -s /bin/bash -d /home/adie5-jump adie5-jump`
+* `sudo -i`
+* `cd /home/adie5-jump`
+* `mkdir -p ./ssh`
+* `chmod 700 ./ssh`
+* `touch /.ssh/authorized_keys`
+* `chmod 600 /.ssh/authorized_keys`
+
+On Traveler - Generate Keys 
+* `ssh-keygen -f .\adie5-jump`
+* `scp ./adie5-jump.pub adie@10.0.17.137:` (LAN address) 
+
+On Jump - Copy Public Key over to Jump User
+* `sudo -i`
+* `cd /home/adie`
+* `cat jump5-adie.pub >> home/adie5-jump/.ssh/authorized_keys`
+* `nano /etc/ssh/sshd_config`
+* uncomment `PubkeyAuthentication Yes`
+
+On Traveler - Passwordless SSH 
+* `ssh -i adie5-jump adie5-jump@10.0.17.137`
