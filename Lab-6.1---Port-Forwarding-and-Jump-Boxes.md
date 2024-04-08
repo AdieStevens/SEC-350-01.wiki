@@ -1,0 +1,22 @@
+# Netplan Configuration
+
+**Hostname**
+
+`sudo nano /etc/hostname`
+`jump-adie` or whatever you want to call it
+
+**Netplan**
+
+`sudo nano /etc/netplan/00-installer-confing.yaml`
+`network:
+   renderer: networkd
+   ethernets:
+     ens160:
+       dhcp4: no
+       addresses: [172.16.50.4/29
+       routes:
+         - to: default
+           via: 172.16.50.2
+       nameservers:
+         addresses: [172.16.50.2]
+   version: 2`
