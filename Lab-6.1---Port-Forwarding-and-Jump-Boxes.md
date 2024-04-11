@@ -2,7 +2,7 @@
 
 **Hostname**
 
-* sudo nano /etc/hostname
+* `sudo nano /etc/hostname`
 * `jump-adie` or whatever you want to call it
 
 **Netplan**
