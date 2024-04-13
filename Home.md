@@ -12,3 +12,8 @@ Welcome to the SEC-350-01 wiki!
 * [[ Lab 3.2 - Wazuh ]]
 * [[ Lab 4.1 - Network Firewalls 1 ]] 
 * [[ Lab 6.1 - Port Forwarding and Jump Boxes ]] 
+* [[ Lab 9.1 - Ad hoc VPN with SSH ]]
+
+# Projects 
+
+- Still have to link OSQuery Project Here
