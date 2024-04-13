@@ -9,9 +9,9 @@ This is very straight forward - Do this on Jump AND mgmt02
 
 # Create a named local Admin 
 
-On mgmt02 
+On mgmt02 - Create new script add following lines
 
-`$Password = Read-Host -AsSecureString`
-`New-LocalUser "name" -Password $Password -FullName "name"`
-`Add-LocalGroupMember -Group "Administrators" -Member "name"`
+* `$Password = Read-Host -AsSecureString`
+* `New-LocalUser "name" -Password $Password -FullName "name"`
+* `Add-LocalGroupMember -Group "Administrators" -Member "name"`
 
