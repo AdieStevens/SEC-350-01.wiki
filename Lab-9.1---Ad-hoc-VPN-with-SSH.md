@@ -1,6 +1,6 @@
 # Enable RDP on Windows Machine 
 
-This is very straight forward - Do this on Jump AND mgmt02 
+This is very straight forward - Do this on Traveler AND mgmt02 
 
 1. Go to settings
 2. System
