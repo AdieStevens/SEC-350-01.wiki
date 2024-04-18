@@ -60,3 +60,60 @@ Put the following lines into powershell script
 4. Enable Remote Desktop
 
 That is it for mgmt02!
+
+# Configuring Jump for Wireguard 
+
+**Internet Connection**
+
+Make sure your jump has internet connection. Test it by pinging `8.8.8.8` if it does not you will have to add the following rule
+
+* `set firewall name DMZ-to-WAN rule 999 action accept`
+* `set firewall name DMZ-to-WAN rule 999 source address 172.16.50.4`
+
+This rule opens up jump to the internet, something we do not want but for installing wireguard we need to. Once wireguard is installed delete this rule!
+
+Once you have internet connection run the following commands to install wireguard 
+
+* `sudo apt install wireguard -y`
+If this does not work then update first 
+* `sudo apt update`
+
+**Server & Client Key Generations** 
+
+To Generate Client Keys run the following command
+
+* `wg genkey | tee /etc/wireguard/client_private_key | wg pubkey > /etc/wireguard/client_public_key`
+
+To Generate Server Keys run the following command 
+
+*  `wg genkey | tee /etc/wireguard/server_private_key | wg pubkey > /etc/wireguard/server_public_key`
+
+**Creating Server and Client Configuration Files**
+
+Server - wg0.conf
+* `sudo nano /etc/wireguard/wg0.conf`
+* Then add the following below: 
+
+Picture Here
+
+**NOTE:** Copy and paste your `server_private_key` into the `PrivateKey` section and then copy and paste your `client_public_key` to the `PublicKey` section. 
+
+
+Client - client.conf
+* `sudo nano /etc/wireguard/client.conf`
+* Then add the following below: 
+
+Picture Here
+
+**NOTE:** Copy and paste your `client_private_key` into `PrivateKey` section and your `server_public_key` into your PublicKey Section.
+
+Now that we have configured our client and server we want to enable wireguard interface on the server 
+
+* `sudo wg-quick up wg0`
+
+# Configuring Traveler02 
+
+**Installing Wireguard on Windows**
+
+Just browse to here: [Wireguard Client Install](https://download.wireguard.com/windows-client/) and install
+
