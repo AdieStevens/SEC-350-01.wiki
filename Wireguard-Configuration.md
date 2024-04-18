@@ -44,3 +44,19 @@ LAN-to-MGMT to Allow RDP
 
 # MGMT02
 
+**Create New Local Admin**
+
+Put the following lines into powershell script
+* `$Password = Read-Host -AsSecureString`
+* `New-LocalUser "name" -Password $Password -FullName "name"`
+* `Add-LocalGroupMember -Group "Administrators" -Member "name"`
+
+
+**Enable RDP**
+
+1. Settings
+2. System
+3. Remote Desktop
+4. Enable Remote Desktop
+
+That is it for mgmt02!
