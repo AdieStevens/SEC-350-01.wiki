@@ -115,5 +115,37 @@ Now that we have configured our client and server we want to enable wireguard in
 
 **Installing Wireguard on Windows**
 
-Just browse to here: [Wireguard Client Install](https://download.wireguard.com/windows-client/) and install
+Just browse to here: [Wireguard Client Install](https://download.wireguard.com/windows-client/)
 
+**Sending Over Client.conf**
+
+We need the client.conf file we configured on jump to be on a Traveler02 so we can use it as a tunnel for Wireguard. To do this is very easy. 
+
+1. SSH into jump `ssh adie@172.16.50.4`
+2. sudo cat /etc/wireguard/client.conf
+3. Copy
+4. File Explore on Traveler 
+5. New Text file
+6. Paste
+
+However, once you save this it will be saved as "client.conf.txt" which we do not want. So click right click the file and hit "rename" then change it to just "client.conf" it will ask you if you are sure you want to  do this and just click "yes" 
+
+**Creating Tunnel and Connection**
+
+Now we can do into Wireguard and click "Import Tunnels from file". Then we naviagate to our client.conf file and hit "open" then "activate". Once it says activate then you have a connection to your "Allowed IP Address". 
+
+* PICTURE 
+
+We want to them open up 'Remote Desktop Connection' and type in that Allowed IP adress to connect to mgmt02 with the port forwarding we have established. 
+
+* PICTURE 
+
+Make sure to sign in with your new local admin credentials that you created on mgmt02 at the beginning. 
+
+# Resources
+
+* Links Here
+
+# Demo Video 
+
+* Link to Demo Video
