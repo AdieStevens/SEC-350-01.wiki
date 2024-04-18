@@ -17,3 +17,4 @@ Welcome to the SEC-350-01 wiki!
 # Projects 
 
 - Still have to link OSQuery Project Here
+* [[ Project 2 - VPN Solution ]]
