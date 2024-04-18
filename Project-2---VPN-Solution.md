@@ -1,0 +1,2 @@
+* [[ Wireguard Summary ]]
+* [[ Wireguard Configuration ]]
