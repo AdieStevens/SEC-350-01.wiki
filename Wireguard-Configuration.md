@@ -94,7 +94,7 @@ Server - wg0.conf
 * `sudo nano /etc/wireguard/wg0.conf`
 * Then add the following below: 
 
-Picture Here
+![image](https://github.com/AdieStevens/SEC-350-01/assets/90576946/0a68fe1c-f32a-4a4d-9e4d-70ba2adf6e55)
 
 **NOTE:** Copy and paste your `server_private_key` into the `PrivateKey` section and then copy and paste your `client_public_key` to the `PublicKey` section. 
 
@@ -103,7 +103,7 @@ Client - client.conf
 * `sudo nano /etc/wireguard/client.conf`
 * Then add the following below: 
 
-Picture Here
+![image](https://github.com/AdieStevens/SEC-350-01/assets/90576946/980fbfee-2a2e-4181-8b99-d0fb3b2d25ba)
 
 **NOTE:** Copy and paste your `client_private_key` into `PrivateKey` section and your `server_public_key` into your PublicKey Section.
 
