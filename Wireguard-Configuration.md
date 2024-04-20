@@ -147,7 +147,10 @@ Make sure to sign in with your new local admin credentials that you created on m
 
 # Resources
 
-* Links Here
+* https://www.wireguard.com/quickstart/ 
+* https://bootstrap-it.com/wireguard-vpn/ 
+* https://www.freecodecamp.org/news/build-your-own-wireguard-vpn-in-five-minutes/ 
+* https://superuser.com/questions/1770829/how-to-setup-a-vpn-tunnel-using-wireguard
 
 # Demo Video 
 
