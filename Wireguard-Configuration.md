@@ -134,13 +134,16 @@ However, once you save this it will be saved as "client.conf.txt" which we do no
 
 Now we can do into Wireguard and click "Import Tunnels from file". Then we naviagate to our client.conf file and hit "open" then "activate". Once it says activate then you have a connection to your "Allowed IP Address". 
 
-* PICTURE 
+![image](https://github.com/AdieStevens/SEC-350-01/assets/90576946/f5c93fd9-6171-4bf3-9f66-ba1176fa6e44)
 
 We want to them open up 'Remote Desktop Connection' and type in that Allowed IP adress to connect to mgmt02 with the port forwarding we have established. 
 
-* PICTURE 
+![image](https://github.com/AdieStevens/SEC-350-01/assets/90576946/b7a5f2da-e874-4295-aa6b-c6adba593db2)
 
 Make sure to sign in with your new local admin credentials that you created on mgmt02 at the beginning. 
+
+![image](https://github.com/AdieStevens/SEC-350-01/assets/90576946/d978d98b-5f41-4a21-a34f-705928b87682)
+
 
 # Resources
 
