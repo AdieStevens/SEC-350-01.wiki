@@ -154,4 +154,4 @@ Make sure to sign in with your new local admin credentials that you created on m
 
 # Demo Video 
 
-* Link to Demo Video
+* [Link to Demo Video](https://drive.google.com/file/d/1gYZaMghRh9VnKVZi8Y4Uv3tO_BdHddxt/view)
